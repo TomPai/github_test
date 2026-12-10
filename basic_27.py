@@ -1,0 +1,11 @@
+#! /usr/bin/python
+#coding=utf-8
+
+def sell(**price): 
+    print (price )
+ 
+sell(apple=10, ball=15, cat=25) 
+ 
+data = {"arg3": 3, "arg2": "two"} 
+sell(**data)
+#sell(data) error
